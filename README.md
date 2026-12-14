@@ -1,64 +1,34 @@
-# Hola, soy Tomás Celli 
+# Hola, soy Tomás Celli
 
-## QA Manual | Testing funcional | De regresión | SmokeTest | Exploratorio | Retest
+## QA Manual | Testing Funcional y de Regresión | API Testing | SQL | IA aplicada a QA
 
-Soy estudiante de Informática, enfocado en QA Manual y en la evolución hacia QA Automation.
+Soy estudiante de **Ingeniería en Informática (UADE)** enfocado en **QA Manual**, con más de cinco años de trayectoria técnica en hardware y soporte, y en formación activa hacia **QA Automation** (Python, Selenium y Pytest).
 
-Tengo experiencia en el diseño y ejecución de casos de prueba, testing funcional, regresión, caja negra, documentación de incidencias y validación de aplicaciones desde la interfaz, las APIs y las bases de datos.
+Tengo experiencia en el diseño y ejecución de planes y casos de prueba, testing funcional, de regresión y caja negra, documentación y seguimiento de incidencias en Jira, validación de APIs con Postman y verificación de datos en bases de datos relacionales con SQL. Además, aplico **Inteligencia Artificial (ChatGPT, Claude)** para acelerar la generación de casos de prueba, derivar escenarios de borde y estandarizar reportes técnicos.
 
-Actualmente estoy ampliando mis conocimientos en automatización con Python, Selenium y Pytest, además de explorar la Inteligencia Artificial aplicada al proceso de testing.
+## Proyectos destacados
 
-##  Competencias de QA
+- **[qa-manual-saucedemo](https://github.com/Tcelli99/qa-manual-saucedemo)** — Proyecto completo de **QA Manual** sobre un e-commerce web: Plan de pruebas, 18 casos de prueba (Markdown + CSV), Matriz de trazabilidad (RTM), 4 Bug Reports estilo Jira y documentación de IA aplicada a QA.
 
-- Diseño de planes, escenarios y casos de prueba
-- Testing funcional y de regresión
-- Pruebas de usabilidad, compatibilidad y caja negra
-- Reporte y seguimiento de bugs
-- Validación de criterios de aceptación
-- API Testing con Postman
-- Validación de datos mediante SQL
-- Metodologías ágiles y Scrum
-- Inteligencia Artificial aplicada a QA
-- Prompt engineering aplicado a testing
+## Competencias de QA y Análisis
 
-##  Tecnologías y herramientas
+- Diseño de planes, escenarios y casos de prueba (STLC)
+- Testing funcional, de regresión, smoke, usabilidad, compatibilidad y caja negra
+- Matriz de trazabilidad y validación de criterios de aceptación
+- Reporte y seguimiento de bugs en Jira
+- API Testing con Postman y validación de datos con SQL
+- Metodologías ágiles (Scrum) e Inteligencia Artificial aplicada a QA
 
-- Jira
-- Postman
-- GitHub
-- SQL
-- Java
-- Python
-- Selenium, en formación
-- Pytest, en formación
+## Tecnologías y herramientas
 
-##  Portfolio de proyectos
+`Jira` · `Postman` · `SQL` · `Bases de Datos Relacionales` · `GitHub` · `Python` · `Java` · `Selenium (en formación)` · `Pytest (en formación)` · `ChatGPT / Claude`
 
-Este espacio reúne proyectos prácticos relacionados con:
+## Idiomas
 
-- Testing manual de aplicaciones web
-- Diseño y ejecución de casos de prueba
-- Elaboración de planes de prueba
-- Documentación y seguimiento de incidencias
-- Pruebas de API con Postman
-- Validaciones de bases de datos con SQL
-- Automatización de pruebas con Selenium y Pytest
-- Aplicación de Inteligencia Artificial al proceso de QA
+- **Español:** Nativo
+- **Inglés:** B2 (Intermedio alto)
 
-Cada proyecto incluirá documentación, evidencias y conclusiones sobre los resultados obtenidos.
+## Contacto
 
-##  Idiomas
-
-- Español: nativo
-- Inglés: B2
-
-##  Conocimientos complementarios
-
-- Diagnóstico y optimización de equipos
-- Soporte técnico de hardware y software
-- Investigación y resolución de problemas técnicos
-
-##  Contacto
-
-- [LinkedIn](https://www.linkedin.com/in/tomas-celli)
-- Correo: `tomasccelli199@gmail.com`
+- **LinkedIn:** [linkedin.com/in/tomas-celli](https://www.linkedin.com/in/tomas-celli/)
+- **Email:** `tomascelli199@gmail.com`
